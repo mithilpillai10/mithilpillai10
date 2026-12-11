@@ -1,6 +1,6 @@
 ### Mithil Pillai
 
-B.Tech CSE (Cybersecurity) @ Manipal University Jaipur — focused on **AI agent security**, **runtime policy enforcement**, and **systems hardening**.
+B.Tech CSE (Cybersecurity) @ Manipal University Jaipur — focused on **AI agent security**.
 
 - **Currently building:** **Mora** (`tripwire-mcp`) — a runtime security gateway & DevTools workbench for Model Context Protocol (MCP) agents *(private pre-release; open-sourcing at v2.0)*
 - **Focus areas:** MCP & LLM tool-call security, Ed25519 delegation & cryptographic audit trails, application security, and hardened container/CI pipelines
