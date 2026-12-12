@@ -2,7 +2,7 @@
 
 B.Tech CSE (Cybersecurity) @ Manipal University Jaipur — focused on **AI agent security**.
 
-- **Currently building:** **Mora** (`tripwire-mcp`) — a runtime security gateway & DevTools workbench for Model Context Protocol (MCP) agents *(private pre-release)*
+- **Currently building:** **Mora** (`tripwire-mcp`) — a runtime security gateway & DevTools workbench for Model Context Protocol (MCP) agents
 - **Focus areas:** MCP & LLM tool-call security, Ed25519 delegation & cryptographic audit trails, application security, and hardened container/CI pipelines
 - **Certifications:** EC-Council Network Defense Essentials (NDE) · Ethical Hacking Essentials (EHE)
 - **Open to:** Cybersecurity, AI Security, AppSec, and Security Engineering internships
